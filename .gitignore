@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated Files
+*.csv
+*.json
+*.html
+backtests/*/iterations/*/
+logs/iterations.jsonl
+logs/session_*.json
+
+# OS
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Project specific
+data/*.csv
+backtests/**/dashboard.html
+*.log
+
+# Don't ignore these
+!.env.example
+!.gitkeep
+!config_templates/
+!docs/
+!src/
+!backtests/.gitkeep
+!logs/.gitkeep
+!data/.gitkeep
